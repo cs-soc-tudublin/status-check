@@ -5,12 +5,6 @@
       "url": "https://cspp.ie",
       "history": [
         {
-          "timestamp": "2026-10-04T03:56:14.071Z",
-          "status": "up",
-          "responseTime": 975,
-          "error": null
-        },
-        {
           "timestamp": "2026-10-05T03:40:57.125Z",
           "status": "up",
           "responseTime": 484,
@@ -363,6 +357,12 @@
           "status": "up",
           "responseTime": 747,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-03T23:22:32.956Z",
+          "status": "up",
+          "responseTime": 577,
+          "error": null
         }
       ]
     },
@@ -370,12 +370,6 @@
       "name": "docs.cspp.ie",
       "url": "https://docs.cspp.ie",
       "history": [
-        {
-          "timestamp": "2026-10-04T03:56:14.443Z",
-          "status": "up",
-          "responseTime": 363,
-          "error": null
-        },
         {
           "timestamp": "2026-10-05T03:40:57.251Z",
           "status": "up",
@@ -729,6 +723,12 @@
           "status": "up",
           "responseTime": 360,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-03T23:22:33.294Z",
+          "status": "up",
+          "responseTime": 329,
+          "error": null
         }
       ]
     },
@@ -736,12 +736,6 @@
       "name": "Evil CS++ (redbrick.dcu.ie)",
       "url": "https://redbrick.dcu.ie/",
       "history": [
-        {
-          "timestamp": "2026-10-04T03:56:17.764Z",
-          "status": "up",
-          "responseTime": 3313,
-          "error": null
-        },
         {
           "timestamp": "2026-10-05T03:40:57.916Z",
           "status": "up",
@@ -1095,9 +1089,15 @@
           "status": "up",
           "responseTime": 4904,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-03T23:22:36.235Z",
+          "status": "up",
+          "responseTime": 2933,
+          "error": null
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-02T19:47:41.865Z"
+  "lastUpdated": "2026-12-03T23:22:36.236Z"
 }
