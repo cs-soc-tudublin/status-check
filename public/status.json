@@ -5,12 +5,6 @@
       "url": "https://cspp.ie",
       "history": [
         {
-          "timestamp": "2026-10-10T03:58:37.548Z",
-          "status": "up",
-          "responseTime": 554,
-          "error": null
-        },
-        {
           "timestamp": "2026-10-11T03:33:36.142Z",
           "status": "up",
           "responseTime": 669,
@@ -363,6 +357,12 @@
           "status": "up",
           "responseTime": 513,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-09T09:11:56.984Z",
+          "status": "up",
+          "responseTime": 596,
+          "error": null
         }
       ]
     },
@@ -370,12 +370,6 @@
       "name": "docs.cspp.ie",
       "url": "https://docs.cspp.ie",
       "history": [
-        {
-          "timestamp": "2026-10-10T03:58:38.015Z",
-          "status": "up",
-          "responseTime": 461,
-          "error": null
-        },
         {
           "timestamp": "2026-10-11T03:33:36.516Z",
           "status": "up",
@@ -729,6 +723,12 @@
           "status": "up",
           "responseTime": 356,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-09T09:11:57.284Z",
+          "status": "up",
+          "responseTime": 291,
+          "error": null
         }
       ]
     },
@@ -736,12 +736,6 @@
       "name": "Evil CS++ (redbrick.dcu.ie)",
       "url": "https://redbrick.dcu.ie/",
       "history": [
-        {
-          "timestamp": "2026-10-10T03:58:38.978Z",
-          "status": "up",
-          "responseTime": 957,
-          "error": null
-        },
         {
           "timestamp": "2026-10-11T03:33:39.809Z",
           "status": "up",
@@ -1095,9 +1089,15 @@
           "status": "up",
           "responseTime": 1150,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-09T09:11:58.299Z",
+          "status": "up",
+          "responseTime": 1007,
+          "error": null
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-08T09:31:47.285Z"
+  "lastUpdated": "2026-12-09T09:11:58.299Z"
 }
