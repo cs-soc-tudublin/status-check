@@ -5,12 +5,6 @@
       "url": "https://cspp.ie",
       "history": [
         {
-          "timestamp": "2026-10-18T02:42:33.876Z",
-          "status": "up",
-          "responseTime": 485,
-          "error": null
-        },
-        {
           "timestamp": "2026-10-19T02:55:43.706Z",
           "status": "up",
           "responseTime": 609,
@@ -363,6 +357,12 @@
           "status": "up",
           "responseTime": 439,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-17T04:23:32.527Z",
+          "status": "up",
+          "responseTime": 621,
+          "error": null
         }
       ]
     },
@@ -370,12 +370,6 @@
       "name": "docs.cspp.ie",
       "url": "https://docs.cspp.ie",
       "history": [
-        {
-          "timestamp": "2026-10-18T02:42:34.098Z",
-          "status": "up",
-          "responseTime": 212,
-          "error": null
-        },
         {
           "timestamp": "2026-10-19T02:55:43.983Z",
           "status": "up",
@@ -729,6 +723,12 @@
           "status": "up",
           "responseTime": 150,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-17T04:23:32.883Z",
+          "status": "up",
+          "responseTime": 347,
+          "error": null
         }
       ]
     },
@@ -736,12 +736,6 @@
       "name": "Evil CS++ (redbrick.dcu.ie)",
       "url": "https://redbrick.dcu.ie/",
       "history": [
-        {
-          "timestamp": "2026-10-18T02:42:36.172Z",
-          "status": "up",
-          "responseTime": 2065,
-          "error": null
-        },
         {
           "timestamp": "2026-10-19T02:55:45.025Z",
           "status": "up",
@@ -1095,9 +1089,15 @@
           "status": "up",
           "responseTime": 3097,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-17T04:23:35.644Z",
+          "status": "up",
+          "responseTime": 2752,
+          "error": null
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-16T10:51:13.677Z"
+  "lastUpdated": "2026-12-17T04:23:35.644Z"
 }
