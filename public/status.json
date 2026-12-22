@@ -5,12 +5,6 @@
       "url": "https://cspp.ie",
       "history": [
         {
-          "timestamp": "2026-10-23T03:02:36.444Z",
-          "status": "up",
-          "responseTime": 555,
-          "error": null
-        },
-        {
           "timestamp": "2026-10-24T02:59:19.010Z",
           "status": "up",
           "responseTime": 419,
@@ -363,6 +357,12 @@
           "status": "up",
           "responseTime": 441,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-22T05:16:00.998Z",
+          "status": "down",
+          "responseTime": null,
+          "error": "Connection failed"
         }
       ]
     },
@@ -370,12 +370,6 @@
       "name": "docs.cspp.ie",
       "url": "https://docs.cspp.ie",
       "history": [
-        {
-          "timestamp": "2026-10-23T03:02:36.784Z",
-          "status": "up",
-          "responseTime": 332,
-          "error": null
-        },
         {
           "timestamp": "2026-10-24T02:59:19.598Z",
           "status": "up",
@@ -729,6 +723,12 @@
           "status": "up",
           "responseTime": 216,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-22T05:16:01.263Z",
+          "status": "up",
+          "responseTime": 255,
+          "error": null
         }
       ]
     },
@@ -736,12 +736,6 @@
       "name": "Evil CS++ (redbrick.dcu.ie)",
       "url": "https://redbrick.dcu.ie/",
       "history": [
-        {
-          "timestamp": "2026-10-23T03:02:40.188Z",
-          "status": "up",
-          "responseTime": 3397,
-          "error": null
-        },
         {
           "timestamp": "2026-10-24T02:59:23.036Z",
           "status": "up",
@@ -1095,9 +1089,15 @@
           "status": "up",
           "responseTime": 3021,
           "error": null
+        },
+        {
+          "timestamp": "2026-12-22T05:16:11.285Z",
+          "status": "down",
+          "responseTime": null,
+          "error": "Connection failed"
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-21T03:42:22.993Z"
+  "lastUpdated": "2026-12-22T05:16:11.285Z"
 }
