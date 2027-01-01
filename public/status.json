@@ -5,12 +5,6 @@
       "url": "https://cspp.ie",
       "history": [
         {
-          "timestamp": "2026-11-02T03:58:59.074Z",
-          "status": "up",
-          "responseTime": 540,
-          "error": null
-        },
-        {
           "timestamp": "2026-11-03T05:00:11.178Z",
           "status": "up",
           "responseTime": 351,
@@ -363,6 +357,12 @@
           "status": "up",
           "responseTime": 679,
           "error": null
+        },
+        {
+          "timestamp": "2027-01-01T05:02:28.776Z",
+          "status": "up",
+          "responseTime": 602,
+          "error": null
         }
       ]
     },
@@ -370,12 +370,6 @@
       "name": "docs.cspp.ie",
       "url": "https://docs.cspp.ie",
       "history": [
-        {
-          "timestamp": "2026-11-02T03:58:59.415Z",
-          "status": "up",
-          "responseTime": 333,
-          "error": null
-        },
         {
           "timestamp": "2026-11-03T05:00:11.549Z",
           "status": "up",
@@ -729,6 +723,12 @@
           "status": "up",
           "responseTime": 347,
           "error": null
+        },
+        {
+          "timestamp": "2027-01-01T05:02:29.087Z",
+          "status": "up",
+          "responseTime": 303,
+          "error": null
         }
       ]
     },
@@ -736,12 +736,6 @@
       "name": "Evil CS++ (redbrick.dcu.ie)",
       "url": "https://redbrick.dcu.ie/",
       "history": [
-        {
-          "timestamp": "2026-11-02T03:59:01.902Z",
-          "status": "up",
-          "responseTime": 2479,
-          "error": null
-        },
         {
           "timestamp": "2026-11-03T05:00:12.276Z",
           "status": "up",
@@ -1095,9 +1089,15 @@
           "status": "up",
           "responseTime": 1259,
           "error": null
+        },
+        {
+          "timestamp": "2027-01-01T05:02:30.075Z",
+          "status": "up",
+          "responseTime": 980,
+          "error": null
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-31T04:47:15.372Z"
+  "lastUpdated": "2027-01-01T05:02:30.075Z"
 }
